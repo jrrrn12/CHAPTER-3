@@ -1,15 +1,9 @@
-<x-layout title="Home">
+<x-layout>
     <x-slot:heading>
         Home Page
     </x-slot:heading>
 
-    <p class="text-lg text-gray-700">
-        WELCOME TO JAWENNS SITE
+    <p class="text-gray-700 text-lg">
+        Welcome to our Job Board! Browse available opportunities and apply today.
     </p>
-
-    <div class="mt-6">
-        <a href="/about" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">
-            Learn More
-        </a>
-    </div>
 </x-layout>
